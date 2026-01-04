@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohima Pitha ghar</title>
+</head>
+<style>
+    /* form.customer-info  label{
+        display: inline-block;
+        border: 2px solid #107413;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 5px;
+        background-color: #f9f9f9;
+    } */
+</style>
+
+<body>
+    <header>
+        <h1 style="text-align: center;">Welcome to Rohima Pitha Ghar</h1>
+
+    </header>
+    <main>
+        <section>
+            <form>
+                <fieldset class="customer-info">
+                    <legend>Customer Information</legend>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required><br><br>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required><br><br>
+                    <label for="phone">Phone:</label>
+                    <input type="tel" id="phone" name="phone"><br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Order Details</legend>
+                    <label for="pitha-type">Select Pitha Type:</label>
+                    <input type="checkbox" id="chitoi" name="pitha-type" value="chitoi">
+                    <label for="chitoi">Chitoi Pitha</label>
+                    <input type="checkbox" id="bhapa" name="pitha-type" value="bhapa">
+                    <label for="bhapa">Bhapa Pitha</label>
+                    <input type="checkbox" id="puli" name="pitha-type" value="puli">
+                    <label for="puli">Puli Pitha</label>
+                    <input type="checkbox" id="patishapta" name="pitha-type" value="patishapta">
+                    <label for="patishapta">Patishapta</label>
+
+
+                </fieldset>
+                <fieldset>
+                    <legend> vorta section</legend>
+
+                    <input type="checkbox" id="alu" name="vorta-type" value="alu">
+                    <label for="alu">Alu Vorta</label>
+                    <input type="checkbox" id="begun" name="vorta-type" value="begun">
+                    <label for="begun">Begun Vorta</label>
+                    <input type="checkbox" id="dim" name="vorta-type" value="dim">
+                    <label for="dim">Dim Vorta</label>
+
+
+
+                </fieldset>
+                </select><br><br>
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity" name="quantity" min="1" required><br><br>
+                <label for="delivery-date">Preferred Delivery Date:</label>
+                <input type="date" id="delivery-date" name="delivery-date" required><br><br>
+                </fieldset>
+                <fieldset>
+                    <legend>Additional Instructions</legend>
+                    <textarea id="instructions" name="instructions" rows="4" cols="50"
+                        placeholder="Any special instructions for your order?"></textarea>
+                </fieldset>
+                <input type="submit" value="Place Order">
+                <input type="reset" value="Reset">
+            </form>
+
+
+        </section>
+    </main>
+
+
+    <footer>
+        <p> &copy; 2024 Rohima Pitha Ghar. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
